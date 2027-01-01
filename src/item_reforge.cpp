@@ -2,6 +2,17 @@
  * Credits: silviu20092
  */
 
+#include "Bag.h"
+#include "DBCStores.h"
+#include "DBCStructure.h"
+#include "Item.h"
+#include "ItemTemplate.h"
+#include "ObjectAccessor.h"
+#include "ObjectMgr.h"
+#include "Opcodes.h"
+#include "SpellInfo.h"
+#include "WorldPacket.h"
+#include "WorldSession.h"
 #include <cmath>
 #include "DatabaseEnv.h"
 #include "Player.h"

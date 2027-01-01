@@ -2,6 +2,11 @@
  * Credits: silviu20092
  */
 
+#include <sstream>
+#include <unordered_map>
+#include <vector>
+#include "Bag.h"
+#include "Item.h"
 #include "ScriptMgr.h"
 #include "ScriptedGossip.h"
 #include "Creature.h"
